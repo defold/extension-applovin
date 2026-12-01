@@ -127,6 +127,9 @@ def render_keep() -> str:
     @android.webkit.JavascriptInterface <methods>;
 }}
 
+# R8 requires EnclosingMethod when the MAX SDK keeps InnerClasses.
+-keepattributes EnclosingMethod
+
 # Moloco 4.12.0 optionally collects LevelPlay impression revenue. It checks for
 # LevelPlay with Class.forName inside a try/catch before registering a listener.
 # Its consumer rules cover com.ironsource.mediationsdk but omit these newer

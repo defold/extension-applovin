@@ -160,6 +160,11 @@ def load_catalog() -> dict[str, Any]:
             raise UpdaterError(
                 f"Android {name} coordinate and version disagree"
             )
+        if "extra_dependencies" in dependency:
+            for extra in _require_string_list(
+                dependency["extra_dependencies"], f"android.{name}.extra_dependencies"
+            ):
+                parse_coordinate(extra)
         for key in ("repository", "metadata_url", "artifact_url"):
             _require_https_url(
                 dependency.get(key), f"android.{name}.{key}"

@@ -60,6 +60,19 @@ def render_gradle(catalog: dict[str, Any]) -> str:
             "",
             "dependencies {",
             f"    implementation '{sdk['coordinate']}'",
+        )
+    )
+    extra_dependencies = sdk.get("extra_dependencies", [])
+    if extra_dependencies:
+        lines.append(
+            "    // Google Play services and OMID require newer AndroidX APIs."
+        )
+        lines.extend(
+            f"    implementation '{dependency}'"
+            for dependency in extra_dependencies
+        )
+    lines.extend(
+        (
             "    // Required by the MAX consent flow used by the example.",
             f"    implementation '{consent['coordinate']}'",
         )

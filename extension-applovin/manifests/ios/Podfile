@@ -8,7 +8,7 @@ source 'https://cdn.cocoapods.org/'
 platform :ios, '12.0'
 inhibit_all_warnings!
 
-pod 'AppLovinSDK', '13.7.0'
+pod 'AppLovinSDK', '13.7.1'
 
 {{#applovin.amazon_ios}}
 # Amazon Publisher Services
@@ -38,17 +38,17 @@ pod 'AppLovinMediationCSJAdapter', '6.7.1.6.0'
 
 {{#applovin.dt_exchange_ios}}
 # DT Exchange
-pod 'AppLovinMediationFyberAdapter', '8.5.1.0'
+pod 'AppLovinMediationFyberAdapter', '8.5.2.0'
 {{/applovin.dt_exchange_ios}}
 
 {{#applovin.google_ios}}
 # Google Bidding and Google AdMob
-pod 'AppLovinMediationGoogleAdapter', '13.12.0.0'
+pod 'AppLovinMediationGoogleAdapter', '13.13.0.0'
 {{/applovin.google_ios}}
 
 {{#applovin.google_ad_manager_ios}}
 # Google Ad Manager
-pod 'AppLovinMediationGoogleAdManagerAdapter', '13.12.0.0'
+pod 'AppLovinMediationGoogleAdManagerAdapter', '13.13.0.0'
 {{/applovin.google_ad_manager_ios}}
 
 {{#applovin.hyprmx_ios}}
@@ -63,7 +63,7 @@ pod 'AppLovinMediationInMobiAdapter', '11.5.0.0'
 
 {{#applovin.ironsource_ios}}
 # ironSource
-pod 'AppLovinMediationIronSourceAdapter', '9.7.0.0.0'
+pod 'AppLovinMediationIronSourceAdapter', '9.8.0.0.0'
 {{/applovin.ironsource_ios}}
 
 {{#applovin.liftoff_ios}}
@@ -73,7 +73,7 @@ pod 'AppLovinMediationVungleAdapter', '7.8.0.0'
 
 {{#applovin.line_ios}}
 # LINE
-pod 'AppLovinMediationLineAdapter', '3.1.1.2'
+pod 'AppLovinMediationLineAdapter', '3.1.2.0'
 {{/applovin.line_ios}}
 
 {{#applovin.maio_ios}}
@@ -103,17 +103,17 @@ pod 'AppLovinMediationMolocoAdapter', '4.12.0.0'
 
 {{#applovin.ogury_ios}}
 # Ogury
-pod 'AppLovinMediationOguryPresageAdapter', '5.3.1.0'
+pod 'AppLovinMediationOguryPresageAdapter', '5.4.0.0'
 {{/applovin.ogury_ios}}
 
 {{#applovin.pangle_ios}}
 # Pangle
-pod 'AppLovinMediationByteDanceAdapter', '8.3.0.9.0'
+pod 'AppLovinMediationByteDanceAdapter', '8.4.0.9.0'
 {{/applovin.pangle_ios}}
 
 {{#applovin.pubmatic_ios}}
 # PubMatic
-pod 'AppLovinMediationPubMaticAdapter', '5.5.0.0'
+pod 'AppLovinMediationPubMaticAdapter', '5.6.0.0'
 {{/applovin.pubmatic_ios}}
 
 {{#applovin.smaato_ios}}
@@ -128,7 +128,7 @@ pod 'AppLovinMediationTencentGDTAdapter', '4.15.21.1'
 
 {{#applovin.unity_ads_ios}}
 # Unity Ads
-pod 'AppLovinMediationUnityAdsAdapter', '4.21.0.1'
+pod 'AppLovinMediationUnityAdsAdapter', '4.22.0.0'
 {{/applovin.unity_ads_ios}}
 
 {{#applovin.verve_ios}}
@@ -143,10 +143,10 @@ pod 'AppLovinMediationMyTargetAdapter', '5.45.0.0'
 
 {{#applovin.yandex_ios}}
 # Yandex
-pod 'AppLovinMediationYandexAdapter', '8.6.0.0'
+pod 'AppLovinMediationYandexAdapter', '8.7.1.0'
 {{/applovin.yandex_ios}}
 
 {{#applovin.yso_ios}}
 # YSO Network
-pod 'AppLovinMediationYSONetworkAdapter', '1.2.1.0'
+pod 'AppLovinMediationYSONetworkAdapter', '1.2.1.1'
 {{/applovin.yso_ios}}

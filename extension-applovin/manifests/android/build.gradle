@@ -39,13 +39,16 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.applovin:applovin-sdk:13.7.0'
+    implementation 'com.applovin:applovin-sdk:13.7.1'
+    // Google Play services and OMID require newer AndroidX APIs.
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.webkit:webkit:1.14.0'
     // Required by the MAX consent flow used by the example.
     implementation 'com.google.android.ump:user-messaging-platform:4.0.0'
 
     {{#applovin.amazon_android}}
     // Amazon Publisher Services
-    implementation 'com.applovin.mediation:amazon-tam-adapter:12.0.5.0'
+    implementation 'com.applovin.mediation:amazon-tam-adapter:12.0.5.1'
     implementation 'com.amazon.android:aps-sdk:12.0.5'
     {{/applovin.amazon_android}}
 
@@ -96,17 +99,17 @@ dependencies {
 
     {{#applovin.ironsource_android}}
     // ironSource
-    implementation 'com.applovin.mediation:ironsource-adapter:9.7.0.0.0'
+    implementation 'com.applovin.mediation:ironsource-adapter:9.8.0.0.0'
     {{/applovin.ironsource_android}}
 
     {{#applovin.liftoff_android}}
     // Liftoff Monetize
-    implementation 'com.applovin.mediation:vungle-adapter:7.8.0.0'
+    implementation 'com.applovin.mediation:vungle-adapter:7.8.1.0'
     {{/applovin.liftoff_android}}
 
     {{#applovin.line_android}}
     // LINE
-    implementation 'com.applovin.mediation:line-adapter:3000.2.0.0'
+    implementation 'com.applovin.mediation:line-adapter:3000.2.0.1'
     {{/applovin.line_android}}
 
     {{#applovin.maio_android}}
@@ -116,7 +119,7 @@ dependencies {
 
     {{#applovin.meta_android}}
     // Meta Audience Network
-    implementation 'com.applovin.mediation:facebook-adapter:6.22.0.1'
+    implementation 'com.applovin.mediation:facebook-adapter:6.22.1.0'
     {{/applovin.meta_android}}
 
     {{#applovin.mintegral_android}}
@@ -131,37 +134,37 @@ dependencies {
 
     {{#applovin.moloco_android}}
     // Moloco
-    implementation 'com.applovin.mediation:moloco-adapter:4.14.1.0'
+    implementation 'com.applovin.mediation:moloco-adapter:4.15.0.0'
     {{/applovin.moloco_android}}
 
     {{#applovin.ogury_android}}
     // Ogury
-    implementation 'com.applovin.mediation:ogury-presage-adapter:6.3.1.1'
+    implementation 'com.applovin.mediation:ogury-presage-adapter:6.4.0.0'
     {{/applovin.ogury_android}}
 
     {{#applovin.pangle_android}}
     // Pangle
-    implementation 'com.applovin.mediation:bytedance-adapter:8.4.0.5.0'
+    implementation 'com.applovin.mediation:bytedance-adapter:8.4.0.6.0'
     {{/applovin.pangle_android}}
 
     {{#applovin.pubmatic_android}}
     // PubMatic
-    implementation 'com.applovin.mediation:pubmatic-adapter:5.4.1.0'
+    implementation 'com.applovin.mediation:pubmatic-adapter:5.6.0.0'
     {{/applovin.pubmatic_android}}
 
     {{#applovin.smaato_android}}
     // Smaato
-    implementation 'com.applovin.mediation:smaato-adapter:23.2.3.0'
+    implementation 'com.applovin.mediation:smaato-adapter:23.3.0.0'
     {{/applovin.smaato_android}}
 
     {{#applovin.unity_ads_android}}
     // Unity Ads
-    implementation 'com.applovin.mediation:unityads-adapter:4.21.0.1'
+    implementation 'com.applovin.mediation:unityads-adapter:4.22.0.0'
     {{/applovin.unity_ads_android}}
 
     {{#applovin.verve_android}}
     // Verve
-    implementation 'com.applovin.mediation:verve-adapter:3.9.3.0'
+    implementation 'com.applovin.mediation:verve-adapter:3.10.0.0'
     {{/applovin.verve_android}}
 
     {{#applovin.vk_android}}
@@ -176,6 +179,6 @@ dependencies {
 
     {{#applovin.yso_android}}
     // YSO Network
-    implementation 'com.applovin.mediation:yso-network-adapter:1.3.9.0'
+    implementation 'com.applovin.mediation:yso-network-adapter:1.3.10.0'
     {{/applovin.yso_android}}
 }

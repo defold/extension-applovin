@@ -51,6 +51,10 @@ For a MAX SDK upgrade:
 
 Keep release dependencies pinned to exact versions.
 
+The iOS Amazon adapter stays at `5.6.6.1` with Amazon Publisher Services SDK
+`5.6.6` to retain support for iOS 12–14. The adapter's `5.7.0.1` release and
+the corresponding Amazon SDK require iOS 15.
+
 ## Build with Bob
 
 The example disables all optional mediation adapters on Android and iOS
@@ -97,6 +101,10 @@ of the native engine variant. The debug variant allows the example's demo
 SDK key to initialize MAX. `--with-symbols` retains R8's `mapping.txt` in
 the bundle's symbols directory; check its R8 header to confirm the shrinker ran.
 See [Defold's R8 settings](https://defold.com/manuals/project-settings/#r8-keep-rules).
+
+The core Android build pins AndroidX Core and WebKit for APIs used by Google
+Play services and AppLovin's Open Measurement SDK. R8 checks these references
+even when every optional adapter is disabled.
 
 When enabling Google adapters for testing, set `applovin.google_android_app_id`
 to Google's public

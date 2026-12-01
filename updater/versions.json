@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026-11-09",
+  "catalog_version": "2026-12-01",
   "scope": {
     "core_sdk_only": true,
     "note": "This catalog locks the AppLovin MAX core SDK and the consent dependency used by the example. Mediated-network adapters are publisher-specific and intentionally remain outside this repository.",
@@ -16,12 +16,16 @@
     "minimum_sdk": 24,
     "target_sdk": 36,
     "sdk": {
-      "coordinate": "com.applovin:applovin-sdk:13.7.0",
-      "version": "13.7.0",
+      "coordinate": "com.applovin:applovin-sdk:13.7.1",
+      "version": "13.7.1",
       "repository": "https://repo1.maven.org/maven2",
       "metadata_url": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/maven-metadata.xml",
-      "artifact_url": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/13.7.0/applovin-sdk-13.7.0.aar",
-      "artifact_sha256": "58d01ce77af9786b4b2d393534a057738bae7fb65f9bb02de7264646b1c6a563",
+      "artifact_url": "https://repo1.maven.org/maven2/com/applovin/applovin-sdk/13.7.1/applovin-sdk-13.7.1.aar",
+      "artifact_sha256": "70b06a438422c6a74c6e33c878a6f9e2f205927f091dcb51a7df9ce010391209",
+      "extra_dependencies": [
+        "androidx.core:core:1.13.1",
+        "androidx.webkit:webkit:1.14.0"
+      ],
       "consumer_rules_sha256": "f5f90d56609c4c342d5373fdd430c34d3487762bc25538c54ed96f581200fabb",
       "consumer_rules": [
         "-dontwarn com.applovin.**",
@@ -35,7 +39,7 @@
         "-keep class com.google.android.gms.tasks.** { *; }",
         "-keep public class com.google.android.ump.** { public protected *; }"
       ],
-      "release": "https://github.com/AppLovin/AppLovin-MAX-SDK-Android/releases/tag/release_13_7_0"
+      "release": "https://github.com/AppLovin/AppLovin-MAX-SDK-Android/releases/tag/release_13_7_1"
     },
     "consent": {
       "coordinate": "com.google.android.ump:user-messaging-platform:4.0.0",
@@ -55,12 +59,12 @@
   "ios": {
     "minimum_version": "12.0",
     "pod": "AppLovinSDK",
-    "version": "13.7.0",
-    "podspec_url": "https://trunk.cocoapods.org/api/v1/pods/AppLovinSDK/specs/13.7.0",
-    "podspec_sha256": "02b6e47ea5d3b05850837cbddc2430b14009547797599606d86644d7ca04ed8d",
-    "archive_url": "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/applovin-ios-sdk-13.7.0.zip",
-    "archive_sha256": "26817641796718063477413a674dec0a8362671c38ec9f6464fc79e7038e1dca",
-    "release": "https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases/tag/release_13_7_0",
+    "version": "13.7.1",
+    "podspec_url": "https://trunk.cocoapods.org/api/v1/pods/AppLovinSDK/specs/13.7.1",
+    "podspec_sha256": "1427adff0ffd16db2d090cfc64a0c98b096a0cd2692d37f241757beb3574d40b",
+    "archive_url": "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/applovin-ios-sdk-13.7.1.zip",
+    "archive_sha256": "d457826f6fee65e8b4599e9d8d7778a95f85b7ecf728e40bbe49a44735f3b8da",
+    "release": "https://github.com/AppLovin/AppLovin-MAX-SDK-iOS/releases/tag/release_13_7_1",
     "skadnetwork_url": "https://skadnetwork-ids.applovin.com/v1/skadnetworkids.json",
     "skadnetwork_ids": [
       "22mmun2rn5.skadnetwork",
@@ -216,14 +220,14 @@
       "zmvfpc5aq8.skadnetwork",
       "zq492l623r.skadnetwork"
     ],
-    "device_framework_subpath": "applovin-ios-sdk-13.7.0/AppLovinSDK.xcframework/ios-arm64/AppLovinSDK.framework",
-    "simulator_framework_subpath": "applovin-ios-sdk-13.7.0/AppLovinSDK.xcframework/ios-arm64_x86_64-simulator/AppLovinSDK.framework",
-    "framework_info_sha256": "e81b48713b3cd7d08a1ef09c804931c320bc664ff90bf5f6ce4db69a4f2b8449",
-    "privacy_manifest_sha256": "80e38881dbfb3b165f9ef35cfa43b28eac00d5b18058a127588c294193841c9f",
+    "device_framework_subpath": "applovin-ios-sdk-13.7.1/AppLovinSDK.xcframework/ios-arm64/AppLovinSDK.framework",
+    "simulator_framework_subpath": "applovin-ios-sdk-13.7.1/AppLovinSDK.xcframework/ios-arm64_x86_64-simulator/AppLovinSDK.framework",
+    "framework_info_sha256": "daf37771883e7582077918f37824dbdd96810090d0e771c27ce49a3f28ca51aa",
+    "privacy_manifest_sha256": "6e32875c9d57e88bb080dcd0aa2e98c31344cf06c54490dc38a0c1287865bf3e",
     "resource_bundle": {
       "directory": "AppLovinSDKResources.bundle",
       "file_count": 28,
-      "tree_sha256": "2c798879011d46946bc8dba5526dd3433f687c0f03fd9e66d4c7575fc96918c5",
+      "tree_sha256": "c636db2dd446aa842ebbf27576c7368aa243084e3b85af1539be6a439cf3e90f",
       "omid_version": "1.6.2"
     },
     "frameworks": [

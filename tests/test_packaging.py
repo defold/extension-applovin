@@ -160,6 +160,8 @@ class PackagingContractTests(unittest.TestCase):
         self.assertIn(
             f"implementation '{android['sdk']['coordinate']}'", gradle
         )
+        for coordinate in android["sdk"]["extra_dependencies"]:
+            self.assertIn(f"    implementation '{coordinate}'\n", gradle)
         self.assertIn(
             f"implementation '{android['consent']['coordinate']}'",
             gradle,
@@ -693,7 +695,7 @@ class PackagingContractTests(unittest.TestCase):
         self.assertIn("unittest discover -s tests -v", workflow)
         self.assertIn("needs: verify", workflow)
         self.assertIn(
-            "d8cbe667757ca1c5f4dfd251bc98660c35e7a65ac84bf0207ccef7607de6d1a1",
+            "f47e0d21fee84c3c1f56adfe5feb1c328f83df9e4fe26f2616a5392b9b710b45",
             workflow,
         )
         self.assertIn(
